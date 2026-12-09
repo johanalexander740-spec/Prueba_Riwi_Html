@@ -197,19 +197,6 @@ strong {
   height: 3px;
   border-radius: var(--radius-pill);
   background-color: var(--color-accent);
-  transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.menu-toggle:checked+.hamburger span:nth-child(1) {
-  transform: translateY(8px) rotate(45deg);
-}
-
-.menu-toggle:checked+.hamburger span:nth-child(2) {
-  opacity: 0;
-}
-
-.menu-toggle:checked+.hamburger span:nth-child(3) {
-  transform: translateY(-8px) rotate(-45deg);
 }
 
 /* ===== Hero ===== */
@@ -311,6 +298,25 @@ strong {
   margin: 0;
   padding: 0;
   color: var(--color-muted);
+}
+
+.Lista_preguntas li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.numero {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
 }
 
 .preguntas-frecuentes {
